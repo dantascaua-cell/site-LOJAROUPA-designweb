@@ -7,7 +7,7 @@
     <title>Legacy | Catálogo</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="catalogo-page">
 
     <header class="cabecalho">
         <div class="container cabecalho-conteudo">
@@ -21,11 +21,6 @@
                 <a class="link-menu ativo" href="catalogo.html">Produtos</a>
                 <a class="link-menu" href="index.html#sobre">Sobre</a>
             </nav>
-
-            <div class="acoes-cabecalho" aria-label="Ícones decorativos">
-                <span class="icone-cabecalho" aria-hidden="true">♙</span>
-                <span class="icone-cabecalho sacola-icone" aria-hidden="true">♧</span>
-            </div>
         </div>
     </header>
 
@@ -94,20 +89,32 @@
         </section>
     </main>
 
-    <footer class="rodape">
-        <div class="container rodape-conteudo">
-            <a class="marca marca-rodape" href="index.html">
-                <span class="marca-simbolo" aria-hidden="true">L</span>
-                <span class="marca-nome">LEGACY</span>
-            </a>
-            <p class="frase-rodape">Jaquetas que marcam gerações.</p>
-            <div class="redes-rodape">
-                <span>SIGA A GENTE</span>
-                <span aria-label="Instagram">◎</span>
-                <span aria-label="TikTok">♪</span>
-            </div>
+    <footer class="rodape rodape-editorial" id="sobre">
+    <div class="container rodape-conteudo">
+      <div class="rodape-superior">
+        <a class="marca marca-rodape" href="index.html" aria-label="Legacy — página inicial">
+          <span class="marca-simbolo" aria-hidden="true">L</span>
+          <span class="marca-nome">LEGACY</span>
+        </a>
+        <div class="redes-rodape" aria-label="Redes sociais">
+          <span class="redes-rodape-titulo">SIGA A GENTE</span>
+          <span class="rede-social" role="img" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="17.6" cy="6.6" r="1.1" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="rede-social" role="img" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M15.5 3h3.1c.3 2 1.5 3.7 3.4 4.4v3.2c-2-.1-3.9-.9-5.4-2.2v6.1a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 1 0 1.6 2.5V3h2.2Z" />
+            </svg>
+          </span>
         </div>
-    </footer>
+      </div>
+      <div class="rodape-inferior"><p>© 2026 Legacy. Todos os direitos reservados.</p></div>
+    </div>
+  </footer>
 
 </body>
 </html>

@@ -9,8 +9,8 @@
 </head>
 <body>
 
-    <!-- CABEÇALHO -->
-    <header class="cabecalho">
+    
+    <header class="cabecalho cabecalho-editorial">
         <div class="container cabecalho-conteudo">
             <a class="marca" href="index.html" aria-label="Legacy - página inicial">
                 <span class="marca-simbolo" aria-hidden="true">L</span>
@@ -19,21 +19,14 @@
 
             <nav class="navegacao" aria-label="Navegação principal">
                 <a class="link-menu" href="index.html">Início</a>
-                <a class="link-menu ativo" href="catalogo.html">Categorias</a>
-                <a class="link-menu" href="compra.html">Carrinho</a>
+                <a class="link-menu ativo" href="catalogo.html">Produtos</a>
                 <a class="link-menu" href="index.html#sobre">Sobre</a>
             </nav>
-
-            <div class="acoes-cabecalho" aria-label="Ícones decorativos">
-                <span class="icone-cabecalho" aria-hidden="true">♙</span>
-                <span class="icone-cabecalho" aria-hidden="true">♡</span>
-                <span class="icone-cabecalho" aria-hidden="true">♧</span>
-            </div>
         </div>
     </header>
 
     <main>
-        <!-- CAMINHO DA PÁGINA -->
+        
         <section class="faixa-titulo-produto">
             <div class="container">
                 <nav class="migalhas migalhas-esquerda" aria-label="Você está aqui">
@@ -46,7 +39,7 @@
             </div>
         </section>
 
-        <!-- DETALHAMENTO DO PRODUTO -->
+        
         <section class="detalhamento-wireframe">
             <div class="container">
                 <div class="produto-detalhe-layout">
@@ -133,7 +126,7 @@
             </div>
         </section>
 
-        <!-- PRODUTOS RELACIONADOS -->
+        
         <section class="produtos-relacionados">
             <div class="container">
                 <h2>VEJA ALGUNS PRODUTOS</h2>
@@ -167,31 +160,32 @@
         </section>
     </main>
 
-    <!-- RODAPÉ -->
-    <footer class="rodape rodape-completo">
-        <div class="container rodape-colunas">
-            <div>
-                <h2>MENU DO FOOTER</h2>
-                <a href="index.html">Início</a>
-                <a href="catalogo.html">Produtos</a>
-                <a href="index.html#sobre">Sobre</a>
+    
+    <footer class="rodape rodape-editorial">
+        <div class="container rodape-conteudo">
+            <div class="rodape-superior">
+                <a class="marca marca-rodape" href="index.html" aria-label="Legacy - página inicial">
+                    <span class="marca-simbolo" aria-hidden="true">L</span>
+                    <span class="marca-nome">LEGACY</span>
+                </a>
+                <div class="redes-rodape" aria-label="Redes sociais">
+                    <span class="redes-rodape-titulo">SIGA A GENTE</span>
+                    <span class="rede-social" role="img" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
+                            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+                            <circle cx="17.6" cy="6.6" r="1.1" fill="currentColor" />
+                        </svg>
+                    </span>
+                    <span class="rede-social" role="img" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M15.5 3h3.1c.3 2 1.5 3.7 3.4 4.4v3.2c-2-.1-3.9-.9-5.4-2.2v6.1a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 1 0 1.6 2.5V3h2.2Z" />
+                        </svg>
+                    </span>
+                </div>
             </div>
-
-            <div>
-                <h2>LINKS</h2>
-                <a href="catalogo.html">Catálogo</a>
-                <a href="compra.html">Carrinho</a>
-                <a href="index.html#sobre">A loja</a>
-            </div>
-
-            <div>
-                <h2>FORMA DE PAGAMENTO</h2>
-                <p>Pix · Cartão · Boleto</p>
-            </div>
-
-            <div>
-                <h2>SIGA A GENTE</h2>
-                <p>Instagram · TikTok</p>
+            <div class="rodape-inferior">
+                <p>© 2026 Legacy. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
