@@ -1,120 +1,64 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Conheça o catálogo de jaquetas Legacy.">
-    <title>Legacy | Catálogo</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legacy | Catálogo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="catalogo-page">
+<body class="catalogo">
+  <header class="topo">
+    <div class="conteudo topo-conteudo">
+      <a class="logo" href="index.html"><span class="logo-letra">L</span> <span class="logo-nome">LEGACY</span></a>
+      <nav class="menu">
+        <a class="menu-link" href="index.html">Início</a>
+        <a class="menu-link ativo" href="catalogo.html">Produtos</a>
+        <a class="menu-link" href="index.html#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
 
-    <header class="cabecalho">
-        <div class="container cabecalho-conteudo">
-            <a class="marca" href="index.html" aria-label="Legacy - página inicial">
-                <span class="marca-simbolo" aria-hidden="true">L</span>
-                <span class="marca-nome">LEGACY</span>
-            </a>
-
-            <nav class="navegacao" aria-label="Navegação principal">
-                <a class="link-menu" href="index.html">Início</a>
-                <a class="link-menu ativo" href="catalogo.html">Produtos</a>
-                <a class="link-menu" href="index.html#sobre">Sobre</a>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <section class="cabecalho-pagina">
-            <div class="container">
-                <p class="etiqueta-secao">COLEÇÃO LEGACY</p>
-                <h1>CATÁLOGO DE JAQUETAS</h1>
-                <p>Encontre o modelo que combina com seu estilo.</p>
-                <nav class="migalhas" aria-label="Você está aqui">
-                    <a href="index.html">Início</a>
-                    <span aria-hidden="true">/</span>
-                    <span>Produtos</span>
-                </nav>
-            </div>
-        </section>
-
-        <section class="secao-catalogo">
-            <div class="container">
-                <div class="grade-produtos">
-                    <article class="cartao-produto">
-                        <a class="imagem-cartao" href="produto.html" aria-label="Ver detalhes da Jaqueta Legacy Classic">
-                            <img src="imagens/jaqueta-legacy-classic.jpg" alt="Jaqueta Legacy Classic preta">
-                        </a>
-                        <div class="informacoes-cartao">
-                            <h2>Jaqueta Legacy Classic</h2>
-                            <p class="preco">R$ 499,90</p>
-                            <a class="link-detalhes" href="produto.html">Ver detalhes <span aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-
-                    <article class="cartao-produto">
-                        <a class="imagem-cartao" href="produto.html" aria-label="Ver detalhes da Jaqueta Legacy Winter">
-                            <img src="imagens/jaqueta-legacy-winter.jpg" alt="Jaqueta Legacy Winter marrom com gola clara">
-                        </a>
-                        <div class="informacoes-cartao">
-                            <h2>Jaqueta Legacy Winter</h2>
-                            <p class="preco">R$ 549,90</p>
-                            <a class="link-detalhes" href="produto.html">Ver detalhes <span aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-
-                    <article class="cartao-produto">
-                        <a class="imagem-cartao" href="produto.html" aria-label="Ver detalhes da Jaqueta Legacy Puffer">
-                            <img src="imagens/jaqueta-legacy-puffer.jpg" alt="Jaqueta Legacy Puffer preta">
-                        </a>
-                        <div class="informacoes-cartao">
-                            <h2>Jaqueta Legacy Puffer</h2>
-                            <p class="preco">R$ 459,90</p>
-                            <a class="link-detalhes" href="produto.html">Ver detalhes <span aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-
-                    <article class="cartao-produto">
-                        <a class="imagem-cartao" href="produto.html" aria-label="Ver detalhes da Jaqueta Legacy Urban">
-                            <img src="imagens/jaqueta-legacy-urban.jpg" alt="Jaqueta Legacy Urban bege com capuz">
-                        </a>
-                        <div class="informacoes-cartao">
-                            <h2>Jaqueta Legacy Urban</h2>
-                            <p class="preco">R$ 519,90</p>
-                            <a class="link-detalhes" href="produto.html">Ver detalhes <span aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="rodape rodape-editorial" id="sobre">
-    <div class="container rodape-conteudo">
-      <div class="rodape-superior">
-        <a class="marca marca-rodape" href="index.html" aria-label="Legacy — página inicial">
-          <span class="marca-simbolo" aria-hidden="true">L</span>
-          <span class="marca-nome">LEGACY</span>
-        </a>
-        <div class="redes-rodape" aria-label="Redes sociais">
-          <span class="redes-rodape-titulo">SIGA A GENTE</span>
-          <span class="rede-social" role="img" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" />
-              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
-              <circle cx="17.6" cy="6.6" r="1.1" fill="currentColor" />
-            </svg>
-          </span>
-          <span class="rede-social" role="img" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="currentColor" d="M15.5 3h3.1c.3 2 1.5 3.7 3.4 4.4v3.2c-2-.1-3.9-.9-5.4-2.2v6.1a6.1 6.1 0 1 1-6.1-6.1c.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 1 0 1.6 2.5V3h2.2Z" />
-            </svg>
-          </span>
+  <main>
+    <section class="titulo-pagina">
+      <div class="conteudo">
+        <p class="etiqueta">COLEÇÃO LEGACY</p>
+        <h1>CATÁLOGO DE JAQUETAS</h1>
+        <p>Encontre o modelo que combina com seu estilo.</p>
+        <nav class="caminho"><a href="index.html">Início</a> / Produtos</nav>
+      </div>
+    </section>
+    <section class="secao-produtos">
+      <div class="conteudo">
+        <div class="grade-produtos">
+          <article class="jaqueta">
+            <a class="imagem-jaqueta" href="produto.html"><img src="imagens/jaqueta-legacy-classic.jpg" alt="Jaqueta Legacy Classic preta"></a>
+            <div class="dados-jaqueta"><h2>Jaqueta Legacy Classic</h2><p class="preco">R$ 499,90</p><a class="detalhes-link" href="produto.html">Ver detalhes →</a></div>
+          </article>
+          <article class="jaqueta">
+            <a class="imagem-jaqueta" href="produto.html"><img src="imagens/jaqueta-legacy-winter.jpg" alt="Jaqueta Legacy Winter marrom com gola clara"></a>
+            <div class="dados-jaqueta"><h2>Jaqueta Legacy Winter</h2><p class="preco">R$ 549,90</p><a class="detalhes-link" href="produto.html">Ver detalhes →</a></div>
+          </article>
+          <article class="jaqueta">
+            <a class="imagem-jaqueta" href="produto.html"><img src="imagens/jaqueta-legacy-puffer.jpg" alt="Jaqueta Legacy Puffer preta"></a>
+            <div class="dados-jaqueta"><h2>Jaqueta Legacy Puffer</h2><p class="preco">R$ 459,90</p><a class="detalhes-link" href="produto.html">Ver detalhes →</a></div>
+          </article>
+          <article class="jaqueta">
+            <a class="imagem-jaqueta" href="produto.html"><img src="imagens/jaqueta-legacy-urban.jpg" alt="Jaqueta Legacy Urban bege com capuz"></a>
+            <div class="dados-jaqueta"><h2>Jaqueta Legacy Urban</h2><p class="preco">R$ 519,90</p><a class="detalhes-link" href="produto.html">Ver detalhes →</a></div>
+          </article>
         </div>
       </div>
-      <div class="rodape-inferior"><p>© 2026 Legacy. Todos os direitos reservados.</p></div>
+    </section>
+  </main>
+  <footer class="rodape" id="sobre">
+    <div class="conteudo conteudo-rodape">
+      <div class="topo-rodape">
+        <a class="logo logo-rodape" href="index.html"><span class="logo-letra">L</span> <span class="logo-nome">LEGACY</span></a>
+        <div class="redes-sociais"><span class="titulo-redes">SIGA A GENTE</span> <span class="rede">IG</span> <span class="rede">TT</span></div>
+      </div>
+      <div class="base-rodape"><p>© 2026 Legacy. Todos os direitos reservados.</p></div>
     </div>
   </footer>
-
 </body>
 </html>
+
