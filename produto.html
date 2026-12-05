@@ -9,7 +9,7 @@
 <body class="produto">
   <header class="topo">
     <div class="conteudo topo-conteudo">
-      <a class="logo" href="index.html"><span class="logo-letra">L</span> <span class="logo-nome">LEGACY</span></a>
+      <a class="logo" href="index.html"><span class="logo-letra">L</span></a>
       <nav class="menu">
         <a class="menu-link" href="index.html">Início</a>
         <a class="menu-link ativo" href="catalogo.html">Produtos</a>
@@ -26,54 +26,77 @@
     <section class="detalhe-produto">
       <div class="conteudo">
         <div class="produto-layout">
-          <div class="foto-principal"><img src="imagens/jaqueta-legacy-classic.jpg" alt="Jaqueta Legacy Classic preta"></div>
+          <div class="foto-principal"><img id="imagem-produto" class="jaqueta-inteira" src="imagens/jaqueta-manfinity-emrg-atualizada.jpg" alt="Jaqueta Manfinity EMRG preta e cinza, com capuz, zíper e estampa de letras e estrelas"></div>
           <div class="dados-produto">
-            <p class="etiqueta">COLEÇÃO LEGACY</p>
-            <h1>Jaqueta Legacy Classic</h1>
-            <p class="preco preco-destaque">R$ 499,90</p>
+            <p class="etiqueta">DETALHES DO PRODUTO</p>
+            <h1 id="nome-produto">Jaqueta Manfinity EMRG</h1>
+            <p id="preco-produto" class="preco preco-destaque">R$ 79,99</p>
             <div class="avaliacao">
               <span class="titulo-campo">Avaliações do produto</span>
               <div class="estrelas">☆ ☆ ☆ ☆ ☆</div>
             </div>
             <div class="informacao">
               <h2>Informações sobre o produto</h2>
-              <p>A Legacy Classic combina um visual atemporal com detalhes marcantes. Uma jaqueta versátil para compor diferentes combinações e expressar seu estilo.</p>
+              <p id="descricao-produto">Jaqueta de manga longa com capuz, zíper e estampa de letras e estrelas.</p>
             </div>
             <div class="informacao">
               <h2>Características do produto</h2>
-              <ul class="caracteristicas">
-                <li>Modelo: Classic</li><li>Cor principal: Preto</li><li>Estilo: Casual</li><li>Material: informação ilustrativa</li>
-                <li>Tamanhos: P, M, G e GG</li>
-                <li>Cores: preto, marrom e bege</li>
+              <ul id="caracteristicas-produto" class="caracteristicas">
+                <li>Modelo: Manfinity EMRG</li><li>Cor: preto e cinza</li><li>Estilo: casual</li><li>Detalhes: capuz e zíper</li>
+                <li>Estampa: letras e estrelas</li>
+                <li>Público: masculino</li>
               </ul>
             </div>
-
+            <div class="opcoes-produto">
+              <div class="opcao-grupo">
+                <h2>Tamanhos</h2>
+                <div id="opcoes-tamanho" class="opcoes-tamanho"></div>
+              </div>
+            </div>
+            <div class="finalizar-compra">
+              <label for="quantidade">Quantidade</label>
+              <input id="quantidade" type="number" min="1" value="1">
+              <button class="botao-compra" type="button"><img src="imagens/icone-carrinho.png" alt="">Adicionar ao carrinho</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
     <section class="produtos-relacionados">
       <div class="conteudo">
-        <h2>VEJA ALGUNS PRODUTOS</h2>
         <div class="grade-relacionados">
-          <article class="produto-relacionado"><img src="imagens/jaqueta-legacy-winter.jpg" alt="Jaqueta Legacy Winter"><div><h3>Jaqueta Legacy Winter</h3><p>R$ 549,90</p></div></article>
-          <article class="produto-relacionado"><img src="imagens/jaqueta-legacy-puffer.jpg" alt="Jaqueta Legacy Puffer"><div><h3>Jaqueta Legacy Puffer</h3><p>R$ 459,90</p></div></article>
-          <article class="produto-relacionado"><img src="imagens/jaqueta-legacy-urban.jpg" alt="Jaqueta Legacy Urban"><div><h3>Jaqueta Legacy Urban</h3><p>R$ 519,90</p></div></article>
+          <article class="produto-relacionado"><a href="produto.html?id=fleece"><img src="imagens/jaqueta-manfinity-fleece-atualizada.jpg" alt="Jaqueta Manfinity EMRG Fleece"><div><h3>Jaqueta Manfinity EMRG Fleece</h3><p>R$ 131,91</p></div></a></article>
+          <article class="produto-relacionado"><a href="produto.html?id=cr7"><img src="imagens/moletom-cristiano-ronaldo-cr7.jpg" alt="Moletom Cristiano Ronaldo CR7"><div><h3>Moletom Cristiano Ronaldo CR7</h3><p>R$ 78,99</p></div></a></article>
+          <article class="produto-relacionado"><a href="produto.html?id=lula"><img src="imagens/moletom-lula-13-pt-2026.jpg" alt="Moletom Lula 13 PT 2026"><div><h3>Moletom Lula 13 PT 2026</h3><p>R$ 159,90</p></div></a></article>
         </div>
       </div>
     </section>
   </main>
-  <footer class="rodape">
+  <footer class="rodape" id="sobre">
     <div class="conteudo conteudo-rodape">
       <div class="topo-rodape">
-        <a class="logo logo-rodape" href="index.html"><span class="logo-letra">L</span> <span class="logo-nome">LEGACY</span></a>
-        <div class="redes-sociais"><span class="titulo-redes">SIGA A GENTE</span> <span class="rede">IG</span> <span class="rede">TT</span></div>
+        <a class="logo logo-rodape" href="index.html">
+          <div class="logo-letra">L</div>
+        </a>
+        <div class="contato-loja">
+          <p>FALE COM A GENTE</p>
+          <p class="telefone">(00) 00000-0000 ↗</p>
+        </div>
       </div>
-      <div class="base-rodape"><p>© 2026 Legacy. Todos os direitos reservados.</p></div>
+      <div class="base-rodape">
+        <p>© 2026 Legacy. Todos os direitos reservados.</p>
+        <div class="redes-sociais">
+          <div>Instagram @legacy.jaquetas ↗</div>
+          <div class="rede"><img src="imagens/instagram-logo.png" alt="Instagram"></div>
+          <div class="rede"><img src="imagens/tiktok-logo.png" alt="TikTok"></div>
+        </div>
+      </div>
     </div>
   </footer>
+  <script src="app/produtos.js"></script>
 </body>
 </html>
+
 
 
 
