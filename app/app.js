@@ -29,23 +29,26 @@ const produtos = {
   }
 };
 
-let produto = produtos.emrg;
+function carregarProduto() {
+  let produto = produtos.emrg;
 
-if (window.location.hash === "#fleece") {
-  produto = produtos.fleece;
-} else if (window.location.hash === "#cr7") {
-  produto = produtos.cr7;
-} else if (window.location.hash === "#lula") {
-  produto = produtos.lula;
+  if (window.location.hash === "#fleece") {
+    produto = produtos.fleece;
+  } else if (window.location.hash === "#cr7") {
+    produto = produtos.cr7;
+  } else if (window.location.hash === "#lula") {
+    produto = produtos.lula;
+  }
+
+  document.getElementById("imagem-produto").src = produto.imagem;
+  document.getElementById("imagem-produto").alt = produto.nome;
+  document.getElementById("nome-produto").innerHTML = produto.nome;
+  document.getElementById("preco-produto").innerHTML = produto.preco;
+  document.getElementById("descricao-produto").innerHTML = produto.descricao;
+  document.getElementById("caracteristicas-produto").innerHTML =
+    "<li>" + produto.caracteristicas[0] + "</li>" +
+    "<li>" + produto.caracteristicas[1] + "</li>";
 }
 
-document.getElementById("imagem-produto").src = produto.imagem;
-document.getElementById("imagem-produto").alt = produto.nome;
-document.getElementById("nome-produto").innerHTML = produto.nome;
-document.getElementById("preco-produto").innerHTML = produto.preco;
-document.getElementById("descricao-produto").innerHTML = produto.descricao;
-document.getElementById("caracteristicas-produto").innerHTML =
-  "<li>" + produto.caracteristicas[0] + "</li>" +
-  "<li>" + produto.caracteristicas[1] + "</li>";
-
-  kkk
+carregarProduto();
+window.onhashchange = carregarProduto;
