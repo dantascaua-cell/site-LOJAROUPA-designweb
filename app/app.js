@@ -47,3 +47,5 @@ document.getElementById("descricao-produto").innerHTML = produto.descricao;
 document.getElementById("caracteristicas-produto").innerHTML =
   "<li>" + produto.caracteristicas[0] + "</li>" +
   "<li>" + produto.caracteristicas[1] + "</li>";
+
+  kkk
