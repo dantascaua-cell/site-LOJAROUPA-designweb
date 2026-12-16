@@ -138,19 +138,11 @@ function exibirLista(qtd = null, nome = null) {
     }
 }
 
-function criarBusca() {
-    const grade = document.querySelector(".grade-produtos");
-    const formulario = document.createElement("form");
-    formulario.id = "busca";
-    formulario.className = "filtro-busca";
-    formulario.innerHTML = `
-        <label for="nome-busca">Buscar jaquetas:</label>
-        <input id="nome-busca" type="search" placeholder="Digite o nome do produto...">
-        <button class="botao botao-escuro" type="submit">Buscar</button>
-    `;
-    grade.before(formulario);
-
+function configurarBusca() {
+    const formulario = document.getElementById("busca");
     const campo = document.getElementById("nome-busca");
+
+    if (!formulario || !campo) return;
 
     campo.addEventListener("input", function () {
         exibirLista(null, campo.value);
@@ -188,7 +180,7 @@ window.addEventListener("load", function () {
     if (document.body.classList.contains("inicio")) {
         exibirLista(4);
     } else if (document.body.classList.contains("catalogo")) {
-        criarBusca();
+        configurarBusca();
         exibirLista();
     } else if (document.body.classList.contains("produto")) {
         carregarDetalhe();
