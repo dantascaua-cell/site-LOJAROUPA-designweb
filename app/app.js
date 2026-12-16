@@ -1,4 +1,3 @@
-// Lista de produtos da loja Legacy.
 const lista = [];
 
 class Produto {
